@@ -26,3 +26,5 @@ DOMAIN-SUFFIX,scribdassets.com
 DOMAIN-SUFFIX,wemod.com
 DOMAIN-SUFFIX,bfhub.com
 DOMAIN-SUFFIX,ttcache.com
+DOMAIN-SUFFIX,mengem.com
+DOMAIN-SUFFIX,gayvd.com
