@@ -29,3 +29,4 @@ DOMAIN-SUFFIX,ttcache.com
 DOMAIN-SUFFIX,mengem.com
 DOMAIN-SUFFIX,gayvd.com
 DOMAIN-SUFFIX,activationspot.com
+DOMAIN-SUFFIX,blackhawknetwork.com
